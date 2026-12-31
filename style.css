@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+margin:0;
+box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #190B12;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: rgb(25,11,18);
+    color: rgb(245, 237, 240);
+    
+}
+section {
+    min-height: auto;
+    padding: 60px;
+    scroll-margin-top: 70px;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+    gap: 65px;
+}
+ul a{
+    text-decoration: none;
+    color: white;
+}
+nav li{
+    list-style: none;
+}
+nav a:hover{
+    background-color: rgb(151, 142, 144);
+    color: rgb(49, 4, 4);
+}
+#home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family:"inter Tight", sans-serif;
+    margin-top: 40px;
+    gap: 40px;
+    align-content: start;
+}
+.paragraph{
+    text-align: right;
+    font-family:"inter Tight", sans-serif;
+    line-height: 2;
+    font-size: 18px;
+    max-width: 250px;
+}
+.main-home{
+    line-height: 1.5;
+    white-space: nowrap;
+    font-size: 38px;
+    flex: 1.2;
+}
+#home img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+}
+.main-home h3{
+    font-size: 20px;
+    font-weight: 500;
+    font-style:oblique;
+}
+.main-home h1 {
+    font-family: "Outfit", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+.main-home h5 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+div h1{
+    font-size: 40px;
+}
+#about{
+    background-color: #190B12;
+    margin: 10px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    column-gap: 60px;
+    font-family: "Inter Tight";
+    padding: 50px 60px;
+    border: 10px solid #D9C4CB;
+    border-radius: 60px;
+    box-shadow: 0 40px 20px rgba(25, 11, 18, 0.08);
+    align-content: start;
+    align-items: center;
+    min-height: auto;
+}
+
+#about h2{
+    font-family: "Outfit",sans-serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 15px;
+    grid-column: 2;
+
+}
+#about p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #E9A5BE;
+    grid-column: 2;
+    text-align: left;
+    max-width: 650px;
+}
+.circle{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+.projects, .achievements{
+    padding: 10px;
+    border: 1px solid #D9C4CB;
+    border-radius: 30px;
+    background-color: #2b1420; 
+    background-color: #190B12;
+    font-family: "Inter Tight", sans-serif;
+    grid-template-columns: 1fr;
+    display: grid;
+    gap: 20px;
+}
+#projects-achievements{
+    display: grid;
+    gap: 40px;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+}
+.main,.sub {
+    padding: 10px;
+    border: 1px solid #D9C4CB;
+    width: 100%;
+    border-radius: 15px;
+}
+.main h4, .sub h3{
+    margin-bottom: 10px;
+    font-family: "Outfit",sans-serif;
+    font-size: 20px;
+    color: #E9A5BE;
+}
+.main p{
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-style: oblique;
+}
+.main a {
+    color: #E9A5BE;
+    text-decoration: none;
+    font-weight: 600;
+}
+.sub p{
+    margin-bottom:20px;
+    line-height: 1.5;
+    font-style: italic;
+}
+#skills {
+    padding: 60px;
+    align-items: start;
+    columns: 3;
+    column-gap: 50px;
+}
+#skills h2{
+    font-size: 50px;
+    font-family: "Outfit",sans-serif;
+    text-align: center;
+    column-span: all;
+    margin-bottom: 30px;
+
+}
+#skills h3{
+    font-size: 30px;
+    font-family: "Outfit",sans-serif;
+    text-align: center;
+    margin-top: 15px;
+    color: #E9A5BE;
+    break-inside: avoid;
+}
+#skills ul{
+     font-size: 20px;
+    font-family: "Inter Tight",sans-serif;
+    text-align: center;
+    text-decoration: none;
+    break-inside: avoid;
+    padding-left: 0;
+}
+#skills li{
+    list-style: none;
+    margin-bottom: 8px;
+}
+#skills p{
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 300;
+    column-span: all;
+    margin-bottom: 30px;
+    font-family: "Inter Tight",sans-serif;
+}
+#contact h3{
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    
+}
+.Contact{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.contact-main{
+    padding: 10px;
+    border: 1px solid #D9C4CB;
+    width: 100%;
+    border-radius: 30px;
+    text-align: center;
+    
+
+}
+.contact-main a{
+    color: #E9A5BE
+}
+#contact p{
+    text-align: center;
+    font-family: "Inter Tight",sans-serif;
+    font-size: 18px;
+    margin: 20px 0 40px;
+    font-style: oblique;
+}
+.contact-main i {
+    font-size: 28px;
+    color: #E9A5BE;
+    margin-right: 8px;
+}
+@media screen and (max-width: 600px) {
+
+    section {
+        padding: 30px 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-home {
+        white-space: normal;
+        font-size: 25px;
+    }
+
+    #home img {
+        width: 80%;
+        height: auto;
+    }
+
+    .paragraph {
+        text-align: center;
+    }
+
+    #about {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .circle {
+        grid-column: 1;
+        grid-row: auto;
+        width: 200px;
+        height: 200px;
+        margin: auto;
+    }
+
+    #about h2,
+    #about p {
+        grid-column: 1;
+        text-align: center;
+    }
+
+    #projects-achievements {
+        grid-template-columns: 1fr;
+    }
+
+    #skills {
+        columns: 1;
+    }
+
+    .Contact {
+        grid-template-columns: 1fr;
+    }
+}
